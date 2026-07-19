@@ -54,9 +54,9 @@ jobs:
       # Step 8: Preview the generated manifests
       - name: Preview Kustomize Output
         run: |
-          kustomize build ./overlays/prod
+          kustomize build ./kustomize-eks-project/overlays/prod
 
       # Step 9: Deploy to Kubernetes
       - name: Deploy to Kubernetes
         run: |
-          kubectl apply -k ./overlays/prod/
+          kubectl apply -k ./kustomize-eks-project/overlays/prod
