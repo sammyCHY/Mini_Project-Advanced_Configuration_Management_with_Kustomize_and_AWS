@@ -506,3 +506,8 @@ In both examples, kustomize generates the respective `ConfigMap` and `secret` re
 
     - Integrate other AWS service like CodeCommit, CodeBuild, and CodeDeploy as needed.
     
+
+  ![The Image shows the CICD using Github Action deployed successfully](image/deployed-cicd-github-action.png)
+
+
+  ![The Image shows the running pods in eks cluster](image/deployed-and-running.png)
